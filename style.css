@@ -1,0 +1,128 @@
+/* Body halaman */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6; /* Abu-abu muda → netral dan bersih */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Judul utama */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0d6efd; /* Biru cerah → sama dengan tombol utama, konsisten */
+}
+
+/* Container utama */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}   
+
+/* Label form */
+form label {
+    font-weight: bold;
+    color: #333; /* Abu gelap → kontras dengan background putih */
+}
+
+/* Input form */
+form input {
+    width: 100%;
+    margin: 5px 0 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Netral, lembut di mata */
+}
+
+/* Tombol submit form */
+button {
+    padding: 10px 18px;
+    background: #0d6efd; /* Biru → konsisten dengan judul */
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer; 
+}
+
+/* Hover tombol */
+button:hover {
+    background: #0a58ca; /* Biru lebih gelap saat hover */
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+/* Sel tabel */
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Header tabel */
+th {
+    background: #e5e7eb; /* Abu muda → lembut tapi membedakan header */
+    color: #111; /* Teks gelap agar terbaca */
+}
+
+/* Tombol edit */
+a.btn-edit {
+    color: #fff;
+    background: #ffc107; /* Kuning → aksen cerah */
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Tombol hapus */
+a.btn-hapus {
+    color: #fff;
+    background: #dc3545; /* Merah → menandakan tindakan penting */
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Hover tombol edit */
+a.btn-edit:hover { 
+    background: #e0a800; /* Kuning lebih gelap */
+}
+
+/* Hover tombol hapus */
+a.btn-hapus:hover { 
+    background: #bb2d3b; /* Merah lebih gelap */
+}
+
+/* Gak ada perubahan besar, cuma biar kolom baru muat dan rapi */
+table th:nth-child(4),
+table td:nth-child(4) {
+    /* Kolom Partai */
+    min-width: 120px; /* Biar gak terlalu sempit */
+}
+
+table th:nth-child(7),
+table td:nth-child(7) {
+    /* Kolom Transport */
+    min-width: 140px;
+}
+
+.container {
+    overflow-x: auto;        /* Biar kalau tabel kegedean, dia scroll, bukan minggat */
+}
+
+table {
+    table-layout: fixed;     /* Biar kolom nurut lebar container */
+    word-wrap: break-word;   /* Pecah teks yang kelewat panjang */
+}
+
+td, th {
+    white-space: normal;     /* Teksturnya gak maksa satu baris */
+}
